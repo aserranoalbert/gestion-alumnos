@@ -1,0 +1,7 @@
+# Archivos generados por Maven
+target/
+# Configuracion local del IDE
+nbproject/private/
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
