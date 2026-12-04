@@ -2,6 +2,6 @@
 target/
 # Configuracion local del IDE
 nbproject/private/
-# Archivos del sistema operativo
+# Archivos del sistema operativoxcxc
 .DS_Store
 Thumbs.db
