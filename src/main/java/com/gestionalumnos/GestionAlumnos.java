@@ -12,6 +12,6 @@ public class GestionAlumnos {
 
     public static void main(String[] args) {
         System.out.println("Hello World!");
-         System.out.println("Hola EDEs!");
+         System.out.println("Hola EDE, estamos a punto de irnos de vacaciones !!!!");
     }
 }
